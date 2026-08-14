@@ -1,13 +1,18 @@
 <h1 align="center">Hi 👋, I'm Mohd Arsh Usmani</h1>
-<h3 align="center">Data Support Analyst @ Insolutions Global Limited | Data Science Postgrad</h3>
+<h3 align="center">Data Support Analyst @ Insolutions Global Limited | Data Science Postgrad | Building AI-powered tools</h3>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=usmaniarsh&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views"/>
+<img src="https://img.shields.io/github/followers/usmaniarsh?label=Followers&style=for-the-badge&color=blue" alt="followers"/>
+</p>
 
 ---
 
 ### 🚀 About Me
 
-- 🔭 Data Support Analyst at **Insolutions Global Limited (Fintech)** — L1 production support for a banking/payment platform processing 100,000+ daily transactions
-- 🎓 Pursuing **Postgraduate Diploma in MSc Data Science**, University of Mumbai (R.D. National College) — CGPA 89.4, Ranked 3rd in Department
-- 💡 Reduced issue recurrence by **40%** and improved processing efficiency by **35%** through SQL, ETL monitoring, and ITIL-aligned problem management
+- 🏦 Data Support Analyst at **Insolutions Global Limited (Fintech)** — L1 production support for a banking/payment platform processing **100,000+ daily transactions** and 10M+ monthly records
+- 🎓 Pursuing **Postgraduate Diploma in MSc Data Science**, University of Mumbai (R.D. National College) — CGPA **89.4**, Ranked 3rd in Department
+- 💡 Reduced issue recurrence by **40%**, improved processing efficiency by **35%**, cut manual batch work by **45%** through SQL, ETL monitoring, and ITIL-aligned problem management
 - 🛠️ Building AI-powered tools — resume parsers, chatbots, automation scripts
 - 📊 Skilled in SQL optimization, ETL pipelines, root cause analysis, and Power BI reporting
 - 🌱 Currently leveling up in Node.js and AI/ML integrations
@@ -15,7 +20,7 @@
 
 ---
 
-### 🌐 Socials
+### 🌐 Connect With Me
 
 <p align="left">
 <a href="https://linkedin.com/in/arshusmani" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -47,12 +52,14 @@
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
 
-**Analytics & BI**
+**Analytics, BI & AI**
 <p align="left">
 <img src="https://img.shields.io/badge/Power BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative AI-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge"/>
 </p>
 
 **Tools & Systems**
@@ -62,26 +69,33 @@
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 <img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Autosys-333333?style=for-the-badge"/>
 </p>
 
 ---
 
 ### 📌 Featured Projects
 
-**[HR RecruitAI](https://ai-resume-shortlisted-hu1y.onrender.com)**
+**[🤖 HR RecruitAI](https://ai-resume-shortlisted-hu1y.onrender.com)**
 Flask-based AI recruitment platform — OCR resume parsing, ATS resume checker, real-time chat, Google OAuth. Cuts 10 hours of manual shortlisting down to 30 minutes.
 `Flask` `SQL` `NLP` `OCR` `WebSockets` `Google OAuth`
 
-**[Air Coolax — Automatic Billing](https://my-application-nash.onrender.com)**
+**[🧾 Air Coolax — Automatic Billing](https://my-application-nash.onrender.com)**
 Automatic billing & invoice generator with an AI chatbot that parses natural-language line items straight into the invoice.
 `Flask` `SQLite` `Tailwind CSS` `AI Chatbot (NLP)`
 
 ---
 
+### 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=usmaniarsh&theme=flat&no-frame=true&row=1&column=7" alt="trophies"/>
+</p>
+
 ### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=usmaniarsh&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=usmaniarsh&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=usmaniarsh&hide_border=true" alt="GitHub Streak" height="170"/>
 </p>
 
@@ -89,14 +103,18 @@ Automatic billing & invoice generator with an AI chatbot that parses natural-lan
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmaniarsh&layout=compact&hide_border=true" alt="Top Langs"/>
 </p>
 
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=usmaniarsh&hide_border=true&theme=react-dark" alt="contribution graph"/>
+</p>
+
 ---
 
 ### 🎓 Certifications
-- Power BI for Beginners — Microsoft
-- Data Analytics Online Course — Deloitte
-- Spoken English Course — Empower English Academy
-- MS-CIT — Vision Futurism Foundation
+- 📈 Power BI for Beginners — Microsoft
+- 📊 Data Analytics Online Course — Deloitte
+- 🗣️ Spoken English Course — Empower English Academy
+- 💻 MS-CIT — Vision Futurism Foundation
 
 ---
 
-<p align="center"><i>Thanks for stopping by — let's build something!</i></p>
+<p align="center"><i>⭐ Open to interesting projects and collaborations — let's build something!</i></p>

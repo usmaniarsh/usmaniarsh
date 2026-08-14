@@ -102,11 +102,7 @@ Automatic billing & invoice generator with an AI chatbot that parses natural-lan
 
 ---
 
-### 🏆 GitHub Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=usmaniarsh&row=1&column=7" alt="trophies"/>
-</p>
 
 ### 📊 GitHub Stats
 

@@ -112,15 +112,11 @@ Automatic billing & invoice generator with an AI chatbot that parses natural-lan
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=usmaniarsh&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=usmaniarsh&hide_border=true" alt="GitHub Streak" height="170"/>
+<img src="https://streak-stats.demolab.com/?user=usmaniarsh&hide_border=true" alt="GitHub Streak" height="170"/>
 </p>
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmaniarsh&layout=compact&hide_border=true" alt="Top Langs"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=usmaniarsh&hide_border=true&theme=react-dark" alt="contribution graph"/>
 </p>
 
 ---
